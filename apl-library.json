@@ -1,20 +1,20 @@
 {
-  "name": "email_normalize",
-  "package": "email-normalize",
-  "version": "1.0.0",
-  "title": "مكتبة email_normalize — مكتبة email_normalize للغة APL للغة APL",
-  "description": "مكتبة email_normalize للغة APL. كلمات عربية للغة APL تلف حزمة email_normalize.",
-  "entry": "email_normalize_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "email-normalize"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "email_normalize"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-email_normalize"
+ "name": "email_normalize",
+ "package": "email-normalize",
+ "version": "1.0.0",
+ "title": "مكتبة email_normalize للغة APL",
+ "description": "مكتبة email_normalize للغة APL. كلمات عربية للغة APL تلف حزمة email_normalize.",
+ "entry": "email_normalize_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "email-normalize"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "email_normalize"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-email_normalize"
 }
